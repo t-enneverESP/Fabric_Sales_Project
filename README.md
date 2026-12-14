@@ -1,4 +1,7 @@
 # Fabric_Sales_Project
+
+> **Update (December 2026):** I built this while studying for DP-700. One thing I'd now change: sales should reference a `customer_id` in a customer table instead of storing `customer_name`, otherwise two customers with the same name can't be told apart. A rework is planned.
+
 A Git Repo synced to my Fabric Sales Pipeline Project
 Parameterised Pipeline with Fabric
 Many businesses may still manage their data in Excel. While this is fine, issues with scaling, file-sprawl, and version control may arise in the future. A parameterised pipeline in Fabric can solve this without the need for full migration, platform-switch, or extensive retraining of end-users across the organisation.
