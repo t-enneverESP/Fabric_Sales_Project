@@ -2,6 +2,8 @@
 
 > **UPDATE (December 2026):** <span style="color:blue">I built this while studying for DP-700. One thing I'd now change: sales should reference a `customer_id` in a customer table instead of storing `customer_name`, otherwise two customers with the same name can't be told apart. A rework is planned.</span>
 
+ > **UPDATE (December 2026):** Project updated here: https://github.com/t-enneverESP/Fabric_Sales_Pipeline_v2 </span>
+
 
 A Git Repo synced to my Fabric Sales Pipeline Project
 Parameterised Pipeline with Fabric
